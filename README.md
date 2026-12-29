@@ -14,7 +14,7 @@ I'm particularly interested in the gap between what AI can theoretically do and 
 - **Recruitment AI** - workflows covering market mapping, sourcing, interview analysis and reporting, used by an entire recruitment team.
 - **WhatWhat(ch)** - a two-player game solving the biggest couples issue in the world: what are we gonna watch tonight? ;)
 
-Over the past three months, I've continued building, testing and experimenting with AI systems. I maintain six project repositories, most of which are private because they contain commercial or internal workflows.
+Over the past year, I've continued building, testing and experimenting with AI systems. I maintain six project repositories, most of which are private because they contain commercial or internal workflows.
 
 I don't build AI for the sake of building AI. I start with a problem.
 
