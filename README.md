@@ -8,13 +8,15 @@ I'm particularly interested in the gap between what AI can theoretically do and 
 
 ## What I've been building
 
-- **Skill Linter** - static analysis for agent instructions. Finds defects that never throw an error.
-- **Buhhu** - an agent orchestration system with human approvals, persistent tasks, external integrations and an audit trail.
-- **Forkast** - an AI-assisted household meal-planning application built for an actual problem in my own home.
-- **Recruitment AI** - workflows covering market mapping, sourcing, interview analysis and reporting, used by an entire recruitment team.
-- **WhatWhat(ch)** - a two-player game solving the biggest couples issue in the world: what are we gonna watch tonight? ;)
+- [**Recruitment AI**](https://github.com/milosz-arch/recruitment-ai-workflows) — recruitment workflows used by an entire team.
+- [**Skill Linter**](https://github.com/milosz-arch/skill-linter-public) — static analysis for agent instructions. Finds defects that never throw an error.
+- [**Buhhu OS**](https://github.com/milosz-arch/buhhu-os) — an experiment in running a one-person business with AI agents, without letting them run it.
+- [**Forkast**](https://github.com/milosz-arch/forkast) — an AI-assisted meal-planning application built for an actual problem in my own home.
+- [**WhatWhat(ch)**](https://github.com/milosz-arch/whatwhatch) — a two-player game solving the biggest couples issue in the world: what are we gonna watch tonight? ;)
 
-Over the past year, I've continued building, testing and experimenting with AI systems. I maintain six project repositories, most of which are private because they contain commercial or internal workflows.
+I started mapping recruitment processes and designing AI skills in January 2026. By June, I was building and experimenting both at work and in my spare time. Some of my work remains private because it contains internal or commercial workflows.
+
+I'm not a software engineer by profession. I enjoy figuring out what needs to be built, how it should work, and how to get there with AI.
 
 I don't build AI for the sake of building AI. I start with a problem.
 
